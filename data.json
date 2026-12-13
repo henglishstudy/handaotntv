@@ -1,0 +1,2629 @@
+{
+  "appTitle": "Sân chơi Trạng Nguyên Tiếng Việt",
+  "exportedAt": "2026-12-13T20:55:12.892Z",
+  "rounds": [
+    {
+      "testId": "V1",
+      "testName": "Thi Hương - Đề số 1",
+      "totalQuestions": 30,
+      "roundNo": "",
+      "openDate": "2026-12-14T00:00",
+      "closeDate": "2026-12-20T23:59",
+      "duration": "30",
+      "isActive": true,
+      "description": "",
+      "questionTarget": 30
+    },
+    {
+      "testId": "V2",
+      "testName": "Thi Hương - Đề số 2",
+      "totalQuestions": 30,
+      "roundNo": "1",
+      "openDate": "2026-12-14T00:00",
+      "closeDate": "2026-12-20T23:59",
+      "duration": "30",
+      "isActive": true,
+      "description": "",
+      "questionTarget": 30
+    }
+  ],
+  "questions": [
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 1,
+      "QuestionID": "1.1",
+      "Type": "mc",
+      "QuestionText": "Từ nào dưới đây được viết đúng chính tả?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "text": "Nấp lánh",
+            "id": "A",
+            "image": ""
+          },
+          {
+            "text": "Lấp lánh",
+            "id": "B",
+            "image": ""
+          },
+          {
+            "id": "C",
+            "text": "Lấp nánh",
+            "image": ""
+          },
+          {
+            "text": "Nấp nánh",
+            "image": "",
+            "id": "D"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "“Lấp lánh” là từ viết đúng chính tả.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 2,
+      "QuestionID": "1.2",
+      "Type": "fill",
+      "QuestionText": "Điền s hoặc x vào chỗ trống để hoàn thành các từ.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "a. {{b1}}ạch sẽ; b. {{b2}}inh xắn; c. {{b3}}ung túc; d. {{b4}}ếp hàng.",
+        "blanks": [
+          {
+            "id": "b1",
+            "placeholder": "Điền s/x",
+            "width": 90
+          },
+          {
+            "id": "b2",
+            "placeholder": "Điền s/x",
+            "width": 90
+          },
+          {
+            "id": "b3",
+            "placeholder": "Điền s/x",
+            "width": 90
+          },
+          {
+            "id": "b4",
+            "placeholder": "Điền s/x",
+            "width": 90
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Các từ đúng là: sạch sẽ, xinh xắn, sung túc, xếp hàng.",
+      "Answer": {
+        "blanks": {
+          "b1": [
+            "s"
+          ],
+          "b2": [
+            "x"
+          ],
+          "b3": [
+            "s"
+          ],
+          "b4": [
+            "x"
+          ]
+        }
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 3,
+      "QuestionID": "1.3",
+      "Type": "mc",
+      "QuestionText": "Dòng nào dưới đây gồm toàn những từ viết đúng chính tả?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Chăm chỉ - trong trẻo - chong chóng."
+          },
+          {
+            "id": "B",
+            "text": "Trăm chỉ - trong trẻo - chong chóng."
+          },
+          {
+            "id": "C",
+            "text": "Chăm chỉ - chong tróng - trong trẻo."
+          },
+          {
+            "id": "D",
+            "text": "Chăm trỉ - trong chẻo - chong chóng."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Các từ “chăm chỉ”, “trong trẻo”, “chong chóng” đều được viết đúng.",
+      "Answer": {
+        "correct": "A"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 4,
+      "QuestionID": "1.4",
+      "Type": "fill",
+      "QuestionText": "Điền r, d hoặc gi vào chỗ trống để hoàn thành các từ.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "a. Em luôn {{b1}}ữ gìn sách vở sạch đẹp. b. Vườn hoa {{b2}}ực rỡ sắc màu. c. Chú bộ đội rất {{b3}}ũng cảm.",
+        "blanks": [
+          {
+            "id": "b1",
+            "placeholder": "Điền r/d/gi",
+            "width": 100
+          },
+          {
+            "id": "b2",
+            "placeholder": "Điền r/d/gi",
+            "width": 100
+          },
+          {
+            "id": "b3",
+            "placeholder": "Điền r/d/gi",
+            "width": 100
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Các từ đúng là: giữ gìn, rực rỡ, dũng cảm.",
+      "Answer": {
+        "blanks": {
+          "b1": [
+            "gi"
+          ],
+          "b2": [
+            "r"
+          ],
+          "b3": [
+            "d"
+          ]
+        }
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 5,
+      "QuestionID": "1.5",
+      "Type": "mc",
+      "QuestionText": "Từ nào dưới đây là đồ dùng học tập?",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797190223/H%C6%B0%C6%A1ng_1_-_C%C3%A2u_5_s8bg4m.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Cánh buồm"
+          },
+          {
+            "id": "B",
+            "text": "Thước kẻ"
+          },
+          {
+            "id": "C",
+            "text": "Dòng suối"
+          },
+          {
+            "id": "D",
+            "text": "Cánh đồng"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Thước kẻ là đồ dùng thường được sử dụng khi học tập.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 6,
+      "QuestionID": "1.6",
+      "Type": "mc",
+      "QuestionText": "Nhóm nào gồm toàn những từ ngữ thuộc chủ điểm Trường học?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Sân trường, bảng đen, phấn trắng."
+          },
+          {
+            "id": "B",
+            "text": "Con suối, cánh đồng, bờ tre."
+          },
+          {
+            "id": "C",
+            "text": "Bác sĩ, bệnh viện, thuốc men."
+          },
+          {
+            "id": "D",
+            "text": "Mưa rào, nắng sớm, gió mùa."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Sân trường, bảng đen và phấn trắng đều gắn với trường học.",
+      "Answer": {
+        "correct": "A"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 7,
+      "QuestionID": "1.7",
+      "Type": "mc",
+      "QuestionText": "Minh rất kiên trì luyện viết mỗi ngày và không bao giờ bỏ cuộc khi gặp bài khó. Từ “kiên trì” có nghĩa gần nhất với từ nào?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Bền bỉ, cố gắng đến cùng."
+          },
+          {
+            "id": "B",
+            "text": "Nóng vội, muốn hoàn thành ngay."
+          },
+          {
+            "id": "C",
+            "text": "Lười biếng, không thích làm việc."
+          },
+          {
+            "id": "D",
+            "text": "Hay thay đổi, không có mục tiêu."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "“Kiên trì” chỉ sự bền bỉ, quyết tâm theo đuổi việc mình làm.",
+      "Answer": {
+        "correct": "A"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 8,
+      "QuestionID": "1.8",
+      "Type": "match",
+      "QuestionText": "Ghép các tiếng ở cột bên trái với tiếng ở cột bên phải để tạo thành từ có nghĩa.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "left": [
+          {
+            "id": "L1",
+            "text": "Chăm"
+          },
+          {
+            "id": "L2",
+            "text": "Quê"
+          },
+          {
+            "id": "L3",
+            "text": "Yêu"
+          },
+          {
+            "id": "L4",
+            "text": "Học"
+          }
+        ],
+        "right": [
+          {
+            "id": "R1",
+            "text": "thương"
+          },
+          {
+            "id": "R2",
+            "text": "sinh"
+          },
+          {
+            "id": "R3",
+            "text": "chỉ"
+          },
+          {
+            "id": "R4",
+            "text": "hương"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Các từ được tạo thành là: chăm chỉ, quê hương, yêu thương, học sinh.",
+      "Answer": {
+        "pairs": {
+          "L1": "R3",
+          "L2": "R4",
+          "L3": "R1",
+          "L4": "R2"
+        }
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 9,
+      "QuestionID": "1.9",
+      "Type": "order",
+      "QuestionText": "Sắp xếp các từ ngữ sau thành một câu hoàn chỉnh.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "trên cành cây"
+          },
+          {
+            "id": "i2",
+            "text": "đang"
+          },
+          {
+            "id": "i3",
+            "text": "Những chú chim nhỏ"
+          },
+          {
+            "id": "i4",
+            "text": "hót líu lo."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu đúng: Những chú chim nhỏ đang hót líu lo trên cành cây.",
+      "Answer": {
+        "correctOrder": [
+          "i3",
+          "i2",
+          "i4",
+          "i1"
+        ]
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 10,
+      "QuestionID": "1.10",
+      "Type": "categorization",
+      "QuestionText": "Hãy xếp các từ ngữ dưới đây vào nhóm thích hợp: từ chỉ sự vật, từ chỉ hoạt động và từ chỉ đặc điểm.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "mái trường"
+          },
+          {
+            "id": "w2",
+            "text": "đọc"
+          },
+          {
+            "id": "w3",
+            "text": "xanh biếc"
+          },
+          {
+            "id": "w4",
+            "text": "học sinh"
+          },
+          {
+            "id": "w5",
+            "text": "chạy"
+          },
+          {
+            "id": "w6",
+            "text": "chăm chỉ"
+          }
+        ],
+        "categories": [
+          {
+            "id": "c1",
+            "text": "Từ chỉ sự vật"
+          },
+          {
+            "id": "c2",
+            "text": "Từ chỉ hoạt động"
+          },
+          {
+            "id": "c3",
+            "text": "Từ chỉ đặc điểm"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Sự vật: mái trường, học sinh. Hoạt động: đọc, chạy. Đặc điểm: xanh biếc, chăm chỉ.",
+      "Answer": {
+        "assignments": {
+          "w1": "c1",
+          "w2": "c2",
+          "w3": "c3",
+          "w4": "c1",
+          "w5": "c2",
+          "w6": "c3"
+        }
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 11,
+      "QuestionID": "1.11",
+      "Type": "mc",
+      "QuestionText": "Trong câu “Các bạn nhỏ đang chăm chú đọc sách trong thư viện”, từ nào chỉ hoạt động?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Các bạn"
+          },
+          {
+            "id": "B",
+            "text": "Chăm chú"
+          },
+          {
+            "id": "C",
+            "text": "Đọc"
+          },
+          {
+            "id": "D",
+            "text": "Thư viện"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "“Đọc” là từ chỉ hoạt động.",
+      "Answer": {
+        "correct": "C"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 12,
+      "QuestionID": "1.12",
+      "Type": "match",
+      "QuestionText": "Nối mỗi câu văn ở cột bên trái với kiểu câu tương ứng ở cột bên phải.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "left": [
+          {
+            "id": "L1",
+            "text": "Đây là chiếc cặp của em."
+          },
+          {
+            "id": "L2",
+            "text": "Mẹ đang nấu cơm."
+          },
+          {
+            "id": "L3",
+            "text": "Bầu trời hôm nay xanh biếc."
+          }
+        ],
+        "right": [
+          {
+            "id": "R1",
+            "text": "Câu nêu đặc điểm"
+          },
+          {
+            "id": "R2",
+            "text": "Câu giới thiệu"
+          },
+          {
+            "id": "R3",
+            "text": "Câu nêu hoạt động"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu 1 giới thiệu chiếc cặp; câu 2 nêu hoạt động nấu cơm; câu 3 nêu đặc điểm của bầu trời.",
+      "Answer": {
+        "pairs": {
+          "L1": "R2",
+          "L2": "R3",
+          "L3": "R1"
+        }
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 13,
+      "QuestionID": "1.13",
+      "Type": "mc",
+      "QuestionText": "Câu nào dưới đây là câu nêu đặc điểm?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Bạn Lan đang đọc sách."
+          },
+          {
+            "id": "B",
+            "text": "Mẹ em là giáo viên."
+          },
+          {
+            "id": "C",
+            "text": "Bông hoa phượng đỏ rực."
+          },
+          {
+            "id": "D",
+            "text": "Chú mèo nằm ngủ trên ghế."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu “Bông hoa phượng đỏ rực” nêu đặc điểm màu sắc của hoa phượng.",
+      "Answer": {
+        "correct": "C"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 14,
+      "QuestionID": "1.14",
+      "Type": "fill",
+      "QuestionText": "Điền dấu phẩy vào hai vị trí còn thiếu trong câu văn.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Trong vườn nhà em có hoa hồng{{b1}} hoa cúc{{b2}} hoa lan và hoa hướng dương.",
+        "blanks": [
+          {
+            "id": "b1",
+            "placeholder": "Dấu phẩy",
+            "width": 70
+          },
+          {
+            "id": "b2",
+            "placeholder": "Dấu phẩy",
+            "width": 70
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu đúng: Trong vườn nhà em có hoa hồng, hoa cúc, hoa lan và hoa hướng dương.",
+      "Answer": {
+        "blanks": {
+          "b1": [
+            ","
+          ],
+          "b2": [
+            ","
+          ]
+        }
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 15,
+      "QuestionID": "1.15",
+      "Type": "select_fill",
+      "QuestionText": "Chọn dấu câu thích hợp cho mỗi câu.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Ôi, bông hoa này đẹp quá{{b1}} Bạn đã hoàn thành bài tập chưa{{b2}} Hôm nay em được điểm mười{{b3}}",
+        "blanks": [
+          {
+            "id": "b1",
+            "options": [
+              {
+                "id": "p1",
+                "text": "."
+              },
+              {
+                "id": "p2",
+                "text": "?"
+              },
+              {
+                "id": "p3",
+                "text": "!"
+              }
+            ]
+          },
+          {
+            "id": "b2",
+            "options": [
+              {
+                "id": "p4",
+                "text": "!"
+              },
+              {
+                "id": "p5",
+                "text": "."
+              },
+              {
+                "id": "p6",
+                "text": "?"
+              }
+            ]
+          },
+          {
+            "id": "b3",
+            "options": [
+              {
+                "id": "p7",
+                "text": "?"
+              },
+              {
+                "id": "p8",
+                "text": "!"
+              },
+              {
+                "id": "p9",
+                "text": "."
+              }
+            ]
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu cảm dùng dấu chấm than; câu hỏi dùng dấu chấm hỏi; câu kể dùng dấu chấm.",
+      "Answer": {
+        "blanks": {
+          "b1": "p3",
+          "b2": "p6",
+          "b3": "p9"
+        }
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 16,
+      "QuestionID": "1.16",
+      "Type": "mc",
+      "QuestionText": "Trong giờ ra chơi, bạn bên cạnh vô tình làm rơi hộp bút khiến bút chì và bút màu văng ra sàn. Em muốn giúp bạn. Em sẽ nói gì?",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797190222/H%C6%B0%C6%A1ng_1_-_C%C3%A2u_16_jb5k2o.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Bạn tự nhặt đi nhé!"
+          },
+          {
+            "id": "B",
+            "text": "Có gì đâu mà phải lo!"
+          },
+          {
+            "id": "C",
+            "text": "Để mình nhặt giúp bạn nhé!"
+          },
+          {
+            "id": "D",
+            "text": "Tại bạn không cất đồ cẩn thận!"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Lời nói ở đáp án C thể hiện sự quan tâm, lịch sự và sẵn lòng giúp đỡ bạn.",
+      "Answer": {
+        "correct": "C"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 17,
+      "QuestionID": "1.17",
+      "Type": "mc",
+      "QuestionText": "Đọc câu văn: “Mặt hồ phẳng lặng như tấm gương khổng lồ.” Sự vật nào được so sánh với tấm gương?",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797190224/H%C6%B0%C6%A1ng_1_-_C%C3%A2u_17_e4i7yb.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Mặt hồ"
+          },
+          {
+            "id": "B",
+            "text": "Bầu trời"
+          },
+          {
+            "id": "C",
+            "text": "Ngọn núi"
+          },
+          {
+            "id": "D",
+            "text": "Dòng sông"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Mặt hồ được so sánh với tấm gương vì mặt nước phẳng lặng, phản chiếu cảnh vật.",
+      "Answer": {
+        "correct": "A"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 18,
+      "QuestionID": "1.18",
+      "Type": "select_fill",
+      "QuestionText": "Chọn hình ảnh thích hợp nhất để hoàn thành câu so sánh.",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797190223/H%C6%B0%C6%A1ng_1_-_C%C3%A2u_18_co9okn.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Tiếng ve ngân vang như {{b1}} giữa mùa hè.",
+        "blanks": [
+          {
+            "id": "b1",
+            "options": [
+              {
+                "id": "o1",
+                "text": "một dàn đồng ca"
+              },
+              {
+                "id": "o2",
+                "text": "một dòng sông"
+              },
+              {
+                "id": "o3",
+                "text": "một cánh diều"
+              },
+              {
+                "id": "o4",
+                "text": "một chiếc lá"
+              }
+            ]
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Tiếng ve của nhiều chú ve cùng cất lên gợi liên tưởng đến một dàn đồng ca.",
+      "Answer": {
+        "blanks": {
+          "b1": "o1"
+        }
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 19,
+      "QuestionID": "1.19",
+      "Type": "fill",
+      "QuestionText": "Điền từ còn thiếu vào câu ca dao.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Công cha như núi Thái {{b1}}. Nghĩa mẹ như nước trong nguồn chảy ra.",
+        "blanks": [
+          {
+            "id": "b1",
+            "placeholder": "Điền từ",
+            "width": 120
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu ca dao quen thuộc là: Công cha như núi Thái Sơn, nghĩa mẹ như nước trong nguồn chảy ra.",
+      "Answer": {
+        "blanks": {
+          "b1": [
+            "Sơn",
+            "sơn"
+          ]
+        }
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 20,
+      "QuestionID": "1.20",
+      "Type": "match",
+      "QuestionText": "Nối thành ngữ ở cột bên trái với ý nghĩa phù hợp ở cột bên phải.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "left": [
+          {
+            "id": "L1",
+            "text": "Nhanh như sóc"
+          },
+          {
+            "id": "L2",
+            "text": "Khỏe như voi"
+          },
+          {
+            "id": "L3",
+            "text": "Mặt tươi như hoa"
+          }
+        ],
+        "right": [
+          {
+            "id": "R1",
+            "text": "Vui vẻ, rạng rỡ"
+          },
+          {
+            "id": "R2",
+            "text": "Rất nhanh nhẹn"
+          },
+          {
+            "id": "R3",
+            "text": "Rất khỏe"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "“Nhanh như sóc” chỉ sự nhanh nhẹn; “khỏe như voi” chỉ sức khỏe; “mặt tươi như hoa” chỉ vẻ vui tươi.",
+      "Answer": {
+        "pairs": {
+          "L1": "R2",
+          "L2": "R3",
+          "L3": "R1"
+        }
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 21,
+      "QuestionID": "1.21",
+      "Type": "mc",
+      "QuestionText": "Câu tục ngữ “Có công mài sắt, có ngày nên kim” khuyên chúng ta điều gì?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Nên sử dụng đồ vật cẩn thận."
+          },
+          {
+            "id": "B",
+            "text": "Chỉ cần làm việc thật nhanh để đạt kết quả."
+          },
+          {
+            "id": "C",
+            "text": "Kiên trì, chăm chỉ thì sẽ đạt được thành công."
+          },
+          {
+            "id": "D",
+            "text": "Không nên lãng phí thời gian vào những việc nhỏ."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Tục ngữ khuyên con người kiên trì, bền bỉ thì sẽ đạt được kết quả tốt.",
+      "Answer": {
+        "correct": "C"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 22,
+      "QuestionID": "1.22",
+      "Type": "mc",
+      "QuestionText": "Thân vàng, đầu nhọn màu đen,\n Có cục tẩy nhỏ nằm trên đầu mình.\n Giúp em viết chữ thật xinh,\n Mỗi ngày đến lớp, chúng mình gặp nhau.\n \n Đố là gì?",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797190222/H%C6%B0%C6%A1ng_1_-_C%C3%A2u_22_bmndxv.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Thước kẻ"
+          },
+          {
+            "id": "B",
+            "text": "Bút chì"
+          },
+          {
+            "id": "C",
+            "text": "Bút mực"
+          },
+          {
+            "id": "D",
+            "text": "Viên phấn"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Bút chì thường có thân dài, ruột chì màu đen và có thể có cục tẩy ở đầu.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 23,
+      "QuestionID": "1.23",
+      "Type": "mc",
+      "QuestionText": "Tích ta tích tắc ngày đêm,\n Hai kim luôn chạy chẳng hề nghỉ ngơi.\n Báo giờ đúng lúc cho người,\n Là vật gì nhỉ, bạn ơi đoán nào?",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797190223/H%C6%B0%C6%A1ng_1_-_C%C3%A2u_23_pcg12a.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Chiếc quạt"
+          },
+          {
+            "id": "B",
+            "text": "Cái đồng hồ"
+          },
+          {
+            "id": "C",
+            "text": "Chiếc đèn bàn"
+          },
+          {
+            "id": "D",
+            "text": "Quyển lịch"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Đồng hồ có kim và dùng để xem giờ.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 24,
+      "QuestionID": "1.24",
+      "Type": "mc",
+      "QuestionText": "Đọc đoạn văn sau và trả lời câu hỏi:\n \n KHU VƯỜN NHỎ CỦA MAI\n Buổi sáng chủ nhật, Mai cùng ông ra khu vườn nhỏ sau nhà. Ông dùng chiếc cuốc xới đất quanh gốc bưởi, còn Mai cầm bình tưới nước cho luống hoa.\n Bỗng một chú bướm vàng bay đến, đậu nhẹ trên bông cúc. Mai khẽ reo lên:\n - Ông ơi, bông hoa đẹp quá!\n Ông mỉm cười:\n - Cây cối cũng như con người, cần được chăm sóc và yêu thương.\n Từ hôm đó, Mai luôn dành thời gian tưới cây và nhặt lá khô trong vườn. Khu vườn ngày càng xanh tốt, những bông hoa thi nhau khoe sắc.\n \n Câu hỏi: Mai cùng ông ra vườn vào thời gian nào?",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797190223/H%C6%B0%C6%A1ng_1_-_C%C3%A2u_24_pr3cem.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Sáng thứ hai"
+          },
+          {
+            "id": "B",
+            "text": "Chiều chủ nhật"
+          },
+          {
+            "id": "C",
+            "text": "Sáng chủ nhật"
+          },
+          {
+            "id": "D",
+            "text": "Chiều thứ bảy"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Ngay câu đầu đoạn văn cho biết Mai cùng ông ra vườn vào buổi sáng chủ nhật.",
+      "Answer": {
+        "correct": "C"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 25,
+      "QuestionID": "1.25",
+      "Type": "mc",
+      "QuestionText": "Đọc đoạn văn sau và trả lời câu hỏi:\n \n KHU VƯỜN NHỎ CỦA MAI\n Buổi sáng chủ nhật, Mai cùng ông ra khu vườn nhỏ sau nhà. Ông dùng chiếc cuốc xới đất quanh gốc bưởi, còn Mai cầm bình tưới nước cho luống hoa.\n Bỗng một chú bướm vàng bay đến, đậu nhẹ trên bông cúc. Mai khẽ reo lên:\n - Ông ơi, bông hoa đẹp quá!\n Ông mỉm cười:\n - Cây cối cũng như con người, cần được chăm sóc và yêu thương.\n Từ hôm đó, Mai luôn dành thời gian tưới cây và nhặt lá khô trong vườn. Khu vườn ngày càng xanh tốt, những bông hoa thi nhau khoe sắc.\n \n Câu hỏi: Mai đã làm công việc gì trong khu vườn?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Xới đất quanh gốc bưởi"
+          },
+          {
+            "id": "B",
+            "text": "Tưới nước cho luống hoa"
+          },
+          {
+            "id": "C",
+            "text": "Hái quả bưởi giúp ông"
+          },
+          {
+            "id": "D",
+            "text": "Cắt tỉa những cành cây khô"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Đoạn văn nêu rõ Mai cầm bình tưới nước cho luống hoa.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 26,
+      "QuestionID": "1.26",
+      "Type": "mc",
+      "QuestionText": "Đọc đoạn văn sau và trả lời câu hỏi:\n \n KHU VƯỜN NHỎ CỦA MAI\n Buổi sáng chủ nhật, Mai cùng ông ra khu vườn nhỏ sau nhà. Ông dùng chiếc cuốc xới đất quanh gốc bưởi, còn Mai cầm bình tưới nước cho luống hoa.\n Bỗng một chú bướm vàng bay đến, đậu nhẹ trên bông cúc. Mai khẽ reo lên:\n - Ông ơi, bông hoa đẹp quá!\n Ông mỉm cười:\n - Cây cối cũng như con người, cần được chăm sóc và yêu thương.\n Từ hôm đó, Mai luôn dành thời gian tưới cây và nhặt lá khô trong vườn. Khu vườn ngày càng xanh tốt, những bông hoa thi nhau khoe sắc.\n \n Câu hỏi: Trong câu “Bỗng một chú bướm vàng bay đến, đậu nhẹ trên bông cúc”, từ “bỗng” có nghĩa gần nhất với từ nào?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Thường xuyên"
+          },
+          {
+            "id": "B",
+            "text": "Bất ngờ"
+          },
+          {
+            "id": "C",
+            "text": "Chậm rãi"
+          },
+          {
+            "id": "D",
+            "text": "Cẩn thận"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "“Bỗng” diễn tả một sự việc xảy ra bất ngờ, đột nhiên.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 27,
+      "QuestionID": "1.27",
+      "Type": "mc",
+      "QuestionText": "Đọc đoạn văn sau và trả lời câu hỏi:\n \n KHU VƯỜN NHỎ CỦA MAI\n Buổi sáng chủ nhật, Mai cùng ông ra khu vườn nhỏ sau nhà. Ông dùng chiếc cuốc xới đất quanh gốc bưởi, còn Mai cầm bình tưới nước cho luống hoa.\n Bỗng một chú bướm vàng bay đến, đậu nhẹ trên bông cúc. Mai khẽ reo lên:\n - Ông ơi, bông hoa đẹp quá!\n Ông mỉm cười:\n - Cây cối cũng như con người, cần được chăm sóc và yêu thương.\n Từ hôm đó, Mai luôn dành thời gian tưới cây và nhặt lá khô trong vườn. Khu vườn ngày càng xanh tốt, những bông hoa thi nhau khoe sắc.\n \n Câu hỏi: Qua câu chuyện, em hiểu được điều gì?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Chỉ người lớn mới có thể chăm sóc cây cối."
+          },
+          {
+            "id": "B",
+            "text": "Muốn có một khu vườn đẹp, cần mua thật nhiều hoa."
+          },
+          {
+            "id": "C",
+            "text": "Chúng ta cần yêu quý và chăm sóc thiên nhiên."
+          },
+          {
+            "id": "D",
+            "text": "Chỉ nên tưới cây vào buổi sáng chủ nhật."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu chuyện nhắc chúng ta biết yêu thương, chăm sóc và bảo vệ cây cối, thiên nhiên.",
+      "Answer": {
+        "correct": "C"
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 28,
+      "QuestionID": "1.28",
+      "Type": "order",
+      "QuestionText": "Sắp xếp các ý sau theo trình tự hợp lý để tạo thành đoạn văn kể về một buổi chăm sóc vườn rau.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "Cuối cùng, em tưới nước cho luống rau."
+          },
+          {
+            "id": "i2",
+            "text": "Sau đó, em nhổ cỏ và vun đất quanh gốc cây."
+          },
+          {
+            "id": "i3",
+            "text": "Sáng chủ nhật, em cùng mẹ chăm sóc vườn rau."
+          },
+          {
+            "id": "i4",
+            "text": "Trước hết, em nhặt lá khô và rác nhỏ trong vườn."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Trình tự hợp lý: giới thiệu thời gian và công việc, nhặt lá, nhổ cỏ vun đất, cuối cùng tưới nước.",
+      "Answer": {
+        "correctOrder": [
+          "i3",
+          "i4",
+          "i2",
+          "i1"
+        ]
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 29,
+      "QuestionID": "1.29",
+      "Type": "drag_drop",
+      "QuestionText": "Chọn các từ trong ngân hàng từ và kéo vào chỗ trống để hoàn thành đoạn văn.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Giờ ra chơi, sân trường trở nên {{b1}}. Các bạn vui vẻ {{b2}} dưới những tán cây xanh. Tiếng cười nói vang lên {{b3}}, làm cho ngôi trường thêm vui tươi.",
+        "blanks": [
+          {
+            "id": "b1"
+          },
+          {
+            "id": "b2"
+          },
+          {
+            "id": "b3"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "nhộn nhịp"
+          },
+          {
+            "id": "w2",
+            "text": "trò chuyện"
+          },
+          {
+            "id": "w3",
+            "text": "rộn rã"
+          },
+          {
+            "id": "w4",
+            "text": "yên tĩnh"
+          },
+          {
+            "id": "w5",
+            "text": "buồn bã"
+          }
+        ],
+        "allowReuse": false
+      },
+      "Points": 1,
+      "Explanation": "Các từ phù hợp lần lượt là: nhộn nhịp, trò chuyện, rộn rã.",
+      "Answer": {
+        "placements": {
+          "b1": "w1",
+          "b2": "w2",
+          "b3": "w3"
+        }
+      }
+    },
+    {
+      "Test": "V1",
+      "TestName": "Thi Hương - Đề số 1",
+      "Ques": 30,
+      "QuestionID": "1.30",
+      "Type": "fill",
+      "QuestionText": "Điền cụm từ thích hợp để hoàn thành ba câu: câu giới thiệu, câu nêu hoạt động và câu nêu đặc điểm về một người bạn.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Đây là {{b1}} của em. Mỗi ngày, bạn ấy {{b2}} cùng em. Bạn ấy rất {{b3}}.",
+        "blanks": [
+          {
+            "id": "b1",
+            "placeholder": "Cụm từ giới thiệu",
+            "width": 180
+          },
+          {
+            "id": "b2",
+            "placeholder": "Hoạt động",
+            "width": 150
+          },
+          {
+            "id": "b3",
+            "placeholder": "Đặc điểm",
+            "width": 130
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Ví dụ hoàn chỉnh: Đây là người bạn thân của em. Mỗi ngày, bạn ấy đọc sách cùng em. Bạn ấy rất chăm chỉ.",
+      "Answer": {
+        "blanks": {
+          "b1": [
+            "người bạn thân"
+          ],
+          "b2": [
+            "đọc sách"
+          ],
+          "b3": [
+            "chăm chỉ"
+          ]
+        }
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 1,
+      "QuestionID": "V2.1",
+      "Type": "mc",
+      "QuestionText": "Trong các dòng dưới đây, dòng nào gồm tất cả các từ được viết đúng chính tả?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Lấp lánh - nỗ lực - xôn xao."
+          },
+          {
+            "id": "B",
+            "text": "Nấp lánh - nỗ lực - xôn xao."
+          },
+          {
+            "id": "C",
+            "text": "Lấp lánh - nỗ nực - xôn xao."
+          },
+          {
+            "id": "D",
+            "text": "Lấp lánh - nỗ lực - sôn xao."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "“Lấp lánh”, “nỗ lực” và “xôn xao” đều viết đúng chính tả.",
+      "Answer": {
+        "correct": "A"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 2,
+      "QuestionID": "V2.2",
+      "Type": "fill",
+      "QuestionText": "Điền phụ âm đầu thích hợp vào mỗi chỗ trống để hoàn thành các từ. Mỗi chỗ trống chỉ cần điền phụ âm đầu, không viết lại cả từ.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "a. {{b1}}ỗ lực vượt qua khó khăn. b. {{b2}}ôn xao tiếng nói cười. c. {{b3}}ăm chú lắng nghe cô giáo giảng bài. d. {{b4}}ực rỡ sắc màu.",
+        "blanks": [
+          {
+            "id": "b1",
+            "placeholder": "Phụ âm đầu",
+            "width": 100
+          },
+          {
+            "id": "b2",
+            "placeholder": "Phụ âm đầu",
+            "width": 100
+          },
+          {
+            "id": "b3",
+            "placeholder": "Phụ âm đầu",
+            "width": 100
+          },
+          {
+            "id": "b4",
+            "placeholder": "Phụ âm đầu",
+            "width": 100
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Các từ đúng là: nỗ lực, xôn xao, chăm chú, rực rỡ.",
+      "Answer": {
+        "blanks": {
+          "b1": [
+            "n"
+          ],
+          "b2": [
+            "x"
+          ],
+          "b3": [
+            "ch"
+          ],
+          "b4": [
+            "r"
+          ]
+        }
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 3,
+      "QuestionID": "V2.3",
+      "Type": "mc",
+      "QuestionText": "Quan sát bức tranh về các đồ dùng học tập. Trong những đồ vật dưới đây, đồ vật nào KHÔNG xuất hiện trong hình?",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797193678/H%C6%B0%C6%A1ng_2_-_C%C3%A2u_9_nr56ez.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Cặp sách."
+          },
+          {
+            "id": "B",
+            "text": "Bút chì."
+          },
+          {
+            "id": "C",
+            "text": "Hồ dán."
+          },
+          {
+            "id": "D",
+            "text": "Thước kẻ."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Theo hình minh họa dự kiến, hồ dán không xuất hiện. Cần bổ sung đúng ảnh câu hỏi trước khi sử dụng.",
+      "Answer": {
+        "correct": "C"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 4,
+      "QuestionID": "V2.4",
+      "Type": "mc",
+      "QuestionText": "Trong giờ luyện đọc, mặc dù có một số từ khó phát âm, Hoa vẫn kiên trì đọc đi đọc lại nhiều lần cho đến khi đọc đúng và rõ ràng. Từ nào dưới đây diễn tả chính xác nhất thái độ của Hoa?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Kiên nhẫn."
+          },
+          {
+            "id": "B",
+            "text": "Hấp tấp."
+          },
+          {
+            "id": "C",
+            "text": "Lơ đãng."
+          },
+          {
+            "id": "D",
+            "text": "Ngập ngừng."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Hoa bền bỉ luyện đọc nhiều lần nên thái độ phù hợp nhất là kiên nhẫn.",
+      "Answer": {
+        "correct": "A"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 5,
+      "QuestionID": "V2.5",
+      "Type": "match",
+      "QuestionText": "Nối mỗi từ ở cột A với từ có nghĩa tương đương ở cột B. Thứ tự các từ ở hai cột đã được xáo trộn.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "left": [
+          {
+            "id": "L1",
+            "text": "Bền bỉ"
+          },
+          {
+            "id": "L2",
+            "text": "Can đảm"
+          },
+          {
+            "id": "L3",
+            "text": "Im ắng"
+          },
+          {
+            "id": "L4",
+            "text": "Rộng lớn"
+          }
+        ],
+        "right": [
+          {
+            "id": "R1",
+            "text": "Bao la"
+          },
+          {
+            "id": "R2",
+            "text": "Yên tĩnh"
+          },
+          {
+            "id": "R3",
+            "text": "Kiên trì"
+          },
+          {
+            "id": "R4",
+            "text": "Dũng cảm"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Bền bỉ - kiên trì; can đảm - dũng cảm; im ắng - yên tĩnh; rộng lớn - bao la.",
+      "Answer": {
+        "pairs": {
+          "L1": "R3",
+          "L2": "R4",
+          "L3": "R2",
+          "L4": "R1"
+        }
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 6,
+      "QuestionID": "V2.6",
+      "Type": "order",
+      "QuestionText": "Hai tiếng dưới đây đang bị đảo lộn thứ tự. Hãy sắp xếp lại để tạo thành một từ chỉ phẩm chất của người luôn nói đúng sự thật, không gian dối.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "THỰC"
+          },
+          {
+            "id": "i2",
+            "text": "TRUNG"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Từ đúng là “trung thực”.",
+      "Answer": {
+        "correctOrder": [
+          "i2",
+          "i1"
+        ]
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 7,
+      "QuestionID": "V2.7",
+      "Type": "order",
+      "QuestionText": "Các cụm từ sau đây đang bị xáo trộn. Hãy sắp xếp chúng thành một câu hoàn chỉnh, diễn đạt đúng mối quan hệ nguyên nhân - kết quả.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "phải hoãn lại."
+          },
+          {
+            "id": "i2",
+            "text": "Vì"
+          },
+          {
+            "id": "i3",
+            "text": "trận bóng của lớp em"
+          },
+          {
+            "id": "i4",
+            "text": "nên"
+          },
+          {
+            "id": "i5",
+            "text": "trời đổ mưa rất to"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Vì trời đổ mưa rất to nên trận bóng của lớp em phải hoãn lại.",
+      "Answer": {
+        "correctOrder": [
+          "i2",
+          "i5",
+          "i4",
+          "i3",
+          "i1"
+        ]
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 8,
+      "QuestionID": "V2.8",
+      "Type": "categorization",
+      "QuestionText": "Phân loại 9 từ ngữ dưới đây vào ba nhóm: từ chỉ sự vật, từ chỉ hoạt động và từ chỉ đặc điểm. Chú ý không nhầm lẫn giữa từ chỉ hoạt động và từ chỉ đặc điểm.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "cánh đồng"
+          },
+          {
+            "id": "w2",
+            "text": "reo hò"
+          },
+          {
+            "id": "w3",
+            "text": "trong veo"
+          },
+          {
+            "id": "w4",
+            "text": "học sinh"
+          },
+          {
+            "id": "w5",
+            "text": "thu hoạch"
+          },
+          {
+            "id": "w6",
+            "text": "dịu dàng"
+          },
+          {
+            "id": "w7",
+            "text": "dòng sông"
+          },
+          {
+            "id": "w8",
+            "text": "nhảy múa"
+          },
+          {
+            "id": "w9",
+            "text": "xanh ngắt"
+          }
+        ],
+        "categories": [
+          {
+            "id": "c1",
+            "text": "Từ chỉ sự vật"
+          },
+          {
+            "id": "c2",
+            "text": "Từ chỉ hoạt động"
+          },
+          {
+            "id": "c3",
+            "text": "Từ chỉ đặc điểm"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Sự vật: cánh đồng, học sinh, dòng sông. Hoạt động: reo hò, thu hoạch, nhảy múa. Đặc điểm: trong veo, dịu dàng, xanh ngắt.",
+      "Answer": {
+        "assignments": {
+          "w1": "c1",
+          "w2": "c2",
+          "w3": "c3",
+          "w4": "c1",
+          "w5": "c2",
+          "w6": "c3",
+          "w7": "c1",
+          "w8": "c2",
+          "w9": "c3"
+        }
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 9,
+      "QuestionID": "V2.9",
+      "Type": "mc",
+      "QuestionText": "Quan sát tranh tình huống giao tiếp. Một bạn nhỏ vừa gặp sự cố trong giờ ra chơi, người bạn bên cạnh đã chủ động hỏi thăm. Nếu em là người vừa được hỏi thăm, câu trả lời nào thể hiện sự lịch sự, biết cảm ơn và mong muốn được giúp đỡ?",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797193678/H%C6%B0%C6%A1ng_2_-_C%C3%A2u_9_nr56ez.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Không cần cậu quan tâm, mình tự làm được!"
+          },
+          {
+            "id": "B",
+            "text": "Mình không sao, cảm ơn cậu đã hỏi thăm. Cậu giúp mình nhặt đồ nhé!"
+          },
+          {
+            "id": "C",
+            "text": "Tại cậu nên mình mới gặp chuyện này!"
+          },
+          {
+            "id": "D",
+            "text": "Cậu đứng tránh ra, đừng làm phiền mình!"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Đáp án B thể hiện sự lịch sự, biết cảm ơn và nhờ bạn giúp đỡ phù hợp.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 10,
+      "QuestionID": "V2.10",
+      "Type": "mc",
+      "QuestionText": "Đọc bốn câu văn sau:\r\nA. Đây là chiếc diều giấy mà bố làm tặng em.\r\nB. Bầu trời buổi sớm trong xanh và cao rộng.\r\nC. Đàn chim én chao liệng trên bầu trời mùa xuân.\r\nD. Mái tóc của bà đã bạc trắng theo năm tháng.\r\n\r\nCâu nào là câu nêu hoạt động?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Câu A."
+          },
+          {
+            "id": "B",
+            "text": "Câu B."
+          },
+          {
+            "id": "C",
+            "text": "Câu C."
+          },
+          {
+            "id": "D",
+            "text": "Câu D."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu C nêu hoạt động “chao liệng” của đàn chim én.",
+      "Answer": {
+        "correct": "C"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 11,
+      "QuestionID": "V2.11",
+      "Type": "select_fill",
+      "QuestionText": "Đọc đoạn hội thoại và lựa chọn dấu câu thích hợp cho từng vị trí.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Mẹ hỏi{{b1}} “Con đã xếp sách vở vào cặp chưa{{b2}}” Em lễ phép đáp{{b3}} “Con xếp xong rồi ạ{{b4}}”",
+        "blanks": [
+          {
+            "id": "b1",
+            "options": [
+              {
+                "id": "o1",
+                "text": ":"
+              },
+              {
+                "id": "o2",
+                "text": ","
+              },
+              {
+                "id": "o3",
+                "text": "."
+              }
+            ]
+          },
+          {
+            "id": "b2",
+            "options": [
+              {
+                "id": "o4",
+                "text": "."
+              },
+              {
+                "id": "o5",
+                "text": "?"
+              },
+              {
+                "id": "o6",
+                "text": "!"
+              }
+            ]
+          },
+          {
+            "id": "b3",
+            "options": [
+              {
+                "id": "o7",
+                "text": ":"
+              },
+              {
+                "id": "o8",
+                "text": ","
+              },
+              {
+                "id": "o9",
+                "text": "."
+              }
+            ]
+          },
+          {
+            "id": "b4",
+            "options": [
+              {
+                "id": "o10",
+                "text": "."
+              },
+              {
+                "id": "o11",
+                "text": "?"
+              },
+              {
+                "id": "o12",
+                "text": "!"
+              }
+            ]
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Dùng dấu hai chấm trước lời nói trực tiếp; dấu hỏi cho câu hỏi; dấu chấm kết thúc câu kể.",
+      "Answer": {
+        "blanks": {
+          "b1": "o1",
+          "b2": "o5",
+          "b3": "o7",
+          "b4": "o10"
+        }
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 12,
+      "QuestionID": "V2.12",
+      "Type": "fill",
+      "QuestionText": "Trong đoạn văn dưới đây, dấu phẩy đã bị bỏ đi. Hãy điền dấu phẩy vào hai vị trí thích hợp.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Trên bàn học của em có sách giáo khoa{{b1}} vở bài tập{{b2}} hộp bút và thước kẻ được sắp xếp ngay ngắn.",
+        "blanks": [
+          {
+            "id": "b1",
+            "placeholder": "Dấu phẩy",
+            "width": 75
+          },
+          {
+            "id": "b2",
+            "placeholder": "Dấu phẩy",
+            "width": 75
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu đúng: Trên bàn học của em có sách giáo khoa, vở bài tập, hộp bút và thước kẻ được sắp xếp ngay ngắn.",
+      "Answer": {
+        "blanks": {
+          "b1": [
+            ","
+          ],
+          "b2": [
+            ","
+          ]
+        }
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 13,
+      "QuestionID": "V2.13",
+      "Type": "mc",
+      "QuestionText": "Trong bốn câu dưới đây, câu nào sử dụng dấu câu đúng nhất?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Mẹ ơi, con đã làm xong bài tập chưa."
+          },
+          {
+            "id": "B",
+            "text": "Ôi, bông hoa phượng nở đẹp quá!"
+          },
+          {
+            "id": "C",
+            "text": "Bạn tên là gì!"
+          },
+          {
+            "id": "D",
+            "text": "Hôm nay, lớp em đi tham quan?"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu cảm thán kết thúc bằng dấu chấm than.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 14,
+      "QuestionID": "V2.14",
+      "Type": "mc",
+      "QuestionText": "Quan sát hình ảnh mặt hồ. Câu văn nào dưới đây sử dụng biện pháp so sánh phù hợp nhất với hình ảnh được miêu tả?",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797193679/H%C6%B0%C6%A1ng_2_-_C%C3%A2u_14_egsecp.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Mặt hồ phẳng lặng như một tấm gương khổng lồ."
+          },
+          {
+            "id": "B",
+            "text": "Mặt hồ nằm giữa những hàng cây xanh mát."
+          },
+          {
+            "id": "C",
+            "text": "Mặt hồ có làn nước trong xanh và mát lạnh."
+          },
+          {
+            "id": "D",
+            "text": "Mặt hồ phản chiếu bóng những ngọn núi xa xa."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Từ “như” nối hình ảnh mặt hồ phẳng lặng với tấm gương.",
+      "Answer": {
+        "correct": "A"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 15,
+      "QuestionID": "V2.15",
+      "Type": "select_fill",
+      "QuestionText": "Chọn hình ảnh thích hợp nhất để hoàn thành câu văn có sử dụng biện pháp so sánh.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Đêm rằm tháng Tám, vầng trăng tròn và sáng như {{b1}} trên nền trời xanh thẳm.",
+        "blanks": [
+          {
+            "id": "b1",
+            "options": [
+              {
+                "id": "o1",
+                "text": "một chiếc đĩa bạc."
+              },
+              {
+                "id": "o2",
+                "text": "một dòng suối nhỏ."
+              },
+              {
+                "id": "o3",
+                "text": "một cánh đồng lúa."
+              },
+              {
+                "id": "o4",
+                "text": "một tiếng chim hót."
+              }
+            ]
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Vầng trăng tròn và sáng gợi liên tưởng đến một chiếc đĩa bạc.",
+      "Answer": {
+        "blanks": {
+          "b1": "o1"
+        }
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 16,
+      "QuestionID": "V2.16",
+      "Type": "match",
+      "QuestionText": "Nối thành ngữ với ý nghĩa tương ứng. Mỗi thành ngữ chỉ ghép với một ý nghĩa.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "left": [
+          {
+            "id": "L1",
+            "text": "Nhanh như cắt"
+          },
+          {
+            "id": "L2",
+            "text": "Hiền như bụt"
+          },
+          {
+            "id": "L3",
+            "text": "Đen như mực"
+          },
+          {
+            "id": "L4",
+            "text": "Khỏe như voi"
+          }
+        ],
+        "right": [
+          {
+            "id": "R1",
+            "text": "Rất khỏe mạnh"
+          },
+          {
+            "id": "R2",
+            "text": "Rất đen"
+          },
+          {
+            "id": "R3",
+            "text": "Rất nhanh"
+          },
+          {
+            "id": "R4",
+            "text": "Rất hiền lành"
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Nhanh như cắt: rất nhanh; hiền như bụt: rất hiền; đen như mực: rất đen; khỏe như voi: rất khỏe.",
+      "Answer": {
+        "pairs": {
+          "L1": "R3",
+          "L2": "R4",
+          "L3": "R2",
+          "L4": "R1"
+        }
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 17,
+      "QuestionID": "V2.17",
+      "Type": "fill",
+      "QuestionText": "Điền từ còn thiếu để hoàn thành câu ca dao nói về tình yêu thương, sự gắn bó giữa con người.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Bầu ơi thương lấy bí cùng,\nTuy rằng khác giống nhưng chung một {{b1}}.",
+        "blanks": [
+          {
+            "id": "b1",
+            "placeholder": "Điền từ",
+            "width": 130
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu ca dao hoàn chỉnh kết thúc bằng “nhưng chung một giàn”.",
+      "Answer": {
+        "blanks": {
+          "b1": [
+            "giàn"
+          ]
+        }
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 18,
+      "QuestionID": "V2.18",
+      "Type": "mc",
+      "QuestionText": "Câu tục ngữ “Thương người như thể thương thân” gửi gắm lời khuyên nào dưới đây?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Chỉ nên giúp đỡ những người thân trong gia đình."
+          },
+          {
+            "id": "B",
+            "text": "Cần biết yêu thương, cảm thông và giúp đỡ người khác như đối với chính mình."
+          },
+          {
+            "id": "C",
+            "text": "Phải luôn làm theo mọi yêu cầu của người khác."
+          },
+          {
+            "id": "D",
+            "text": "Chỉ cần quan tâm đến những người có hoàn cảnh giống mình."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Tục ngữ khuyên chúng ta biết yêu thương, cảm thông và giúp đỡ mọi người.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 19,
+      "QuestionID": "V2.19",
+      "Type": "mc",
+      "QuestionText": "Quan sát hình ảnh minh họa tiếng ve mùa hạ. Đọc câu văn: “Tiếng ve râm ran như một dàn đồng ca của mùa hạ.” Từ ngữ nào trực tiếp thể hiện phép so sánh trong câu trên?",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797193678/H%C6%B0%C6%A1ng_2_-_C%C3%A2u_19_rgudon.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Râm ran."
+          },
+          {
+            "id": "B",
+            "text": "Như."
+          },
+          {
+            "id": "C",
+            "text": "Đồng ca."
+          },
+          {
+            "id": "D",
+            "text": "Mùa hạ."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Từ “như” trực tiếp nối hai sự vật được so sánh.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 20,
+      "QuestionID": "V2.20",
+      "Type": "mc",
+      "QuestionText": "Quan sát hình ảnh và giải câu đố:\r\n\r\nThân tôi được làm bằng gỗ,\r\nRuột tôi màu đen, đầu có cục tẩy.\r\nMỗi khi viết chữ trên giấy,\r\nTôi ngắn dần đi, giúp bạn viết hay.\r\n\r\nĐố là vật gì?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Bút mực."
+          },
+          {
+            "id": "B",
+            "text": "Bút chì."
+          },
+          {
+            "id": "C",
+            "text": "Viên phấn."
+          },
+          {
+            "id": "D",
+            "text": "Thước kẻ."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Bút chì thường có thân gỗ, ruột chì màu đen và ngắn dần khi sử dụng.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 21,
+      "QuestionID": "V2.21",
+      "Type": "mc",
+      "QuestionText": "Quan sát hình ảnh và giải câu đố:\r\n\r\nMặt tròn có số quanh mình,\r\nHai kim luôn chạy lặng thinh chẳng lời.\r\nMột kim ngắn, một kim dài,\r\nCùng nhau chỉ đúng giờ giấc mỗi ngày.\r\n\r\nĐố là vật gì?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Chiếc la bàn."
+          },
+          {
+            "id": "B",
+            "text": "Cái đồng hồ."
+          },
+          {
+            "id": "C",
+            "text": "Chiếc quạt điện."
+          },
+          {
+            "id": "D",
+            "text": "Quyển lịch treo tường."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Đồng hồ có mặt số và kim giờ, kim phút dùng để xem giờ.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 22,
+      "QuestionID": "V2.22",
+      "Type": "mc",
+      "QuestionText": "Đọc câu chuyện sau và trả lời câu hỏi:\r\n\r\nKHU VƯỜN SAU CƠN MƯA\r\nChiều thứ bảy, Mai theo ông ra khu vườn sau nhà. Cơn mưa đêm trước làm đất mềm và để lại những giọt nước long lanh trên lá. Một vài cành hoa cúc nghiêng xuống; đất quanh gốc cũng bị nước mưa cuốn đi.\r\n\r\nÔng không vội dựng cành hoa ngay mà bảo Mai quan sát xem cây nào cần được chăm sóc trước. Mai nhận ra khóm cúc bị trơ rễ, liền cùng ông vun thêm đất, cắm một que nhỏ để đỡ thân cây rồi tưới nhẹ.\r\n\r\nĐang làm, Mai thấy một chú bướm vàng đậu trên bông hoa. Em định đưa tay bắt, nhưng ông khẽ nhắc:\r\n- Con hãy ngắm bằng mắt thôi. Đôi cánh bướm mỏng manh, nếu chạm mạnh có thể làm bướm bị thương.\r\n\r\nMai rụt tay lại. Khi khu vườn gọn gàng, ông nói:\r\n- Chăm cây không chỉ là tưới nước; còn phải biết quan sát và hiểu điều cây cần.\r\n\r\nMai mỉm cười, cảm thấy mình vừa học được một bài học mới.\r\n\r\nCâu hỏi: Vì sao ông không vội dựng những cành hoa bị nghiêng ngay mà yêu cầu Mai quan sát trước?",
+      "Image": "https://res.cloudinary.com/dhxf4lkiu/image/upload/v1797193679/H%C6%B0%C6%A1ng_2_-_C%C3%A2u_14_egsecp.jpg",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Vì ông muốn Mai tự tìm một bông hoa đẹp nhất trong vườn."
+          },
+          {
+            "id": "B",
+            "text": "Vì ông muốn chờ đất khô hoàn toàn rồi mới chăm sóc cây."
+          },
+          {
+            "id": "C",
+            "text": "Vì ông muốn xác định cây nào đang bị hư hại và cần được chăm sóc trước."
+          },
+          {
+            "id": "D",
+            "text": "Vì ông muốn Mai quan sát những chú bướm đang bay trong vườn."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Ông muốn Mai quan sát để nhận ra cây nào bị ảnh hưởng và cần được chăm sóc trước.",
+      "Answer": {
+        "correct": "C"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 23,
+      "QuestionID": "V2.23",
+      "Type": "mc",
+      "QuestionText": "Đọc câu chuyện sau và trả lời câu hỏi:\r\n\r\nKHU VƯỜN SAU CƠN MƯA\r\nChiều thứ bảy, Mai theo ông ra khu vườn sau nhà. Cơn mưa đêm trước làm đất mềm và để lại những giọt nước long lanh trên lá. Một vài cành hoa cúc nghiêng xuống; đất quanh gốc cũng bị nước mưa cuốn đi.\r\n\r\nÔng không vội dựng cành hoa ngay mà bảo Mai quan sát xem cây nào cần được chăm sóc trước. Mai nhận ra khóm cúc bị trơ rễ, liền cùng ông vun thêm đất, cắm một que nhỏ để đỡ thân cây rồi tưới nhẹ.\r\n\r\nĐang làm, Mai thấy một chú bướm vàng đậu trên bông hoa. Em định đưa tay bắt, nhưng ông khẽ nhắc:\r\n- Con hãy ngắm bằng mắt thôi. Đôi cánh bướm mỏng manh, nếu chạm mạnh có thể làm bướm bị thương.\r\n\r\nMai rụt tay lại. Khi khu vườn gọn gàng, ông nói:\r\n- Chăm cây không chỉ là tưới nước; còn phải biết quan sát và hiểu điều cây cần.\r\n\r\nMai mỉm cười, cảm thấy mình vừa học được một bài học mới.\r\n\r\nCâu hỏi: Chi tiết nào dưới đây cho thấy trận mưa đêm trước đã ảnh hưởng đến khu vườn?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Những giọt nước đọng trên lá, cành hoa nghiêng xuống và đất quanh gốc bị cuốn đi."
+          },
+          {
+            "id": "B",
+            "text": "Những chú bướm vàng bay đến đậu trên các bông hoa."
+          },
+          {
+            "id": "C",
+            "text": "Mai cùng ông vun đất, cắm que nhỏ và tưới nước cho cây."
+          },
+          {
+            "id": "D",
+            "text": "Ông kể cho Mai nghe về cách chăm sóc cây trong vườn."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Đây là những chi tiết được nêu trực tiếp ở phần đầu câu chuyện.",
+      "Answer": {
+        "correct": "A"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 24,
+      "QuestionID": "V2.24",
+      "Type": "mc",
+      "QuestionText": "Đọc câu chuyện sau và trả lời câu hỏi:\r\n\r\nKHU VƯỜN SAU CƠN MƯA\r\nChiều thứ bảy, Mai theo ông ra khu vườn sau nhà. Cơn mưa đêm trước làm đất mềm và để lại những giọt nước long lanh trên lá. Một vài cành hoa cúc nghiêng xuống; đất quanh gốc cũng bị nước mưa cuốn đi.\r\n\r\nÔng không vội dựng cành hoa ngay mà bảo Mai quan sát xem cây nào cần được chăm sóc trước. Mai nhận ra khóm cúc bị trơ rễ, liền cùng ông vun thêm đất, cắm một que nhỏ để đỡ thân cây rồi tưới nhẹ.\r\n\r\nĐang làm, Mai thấy một chú bướm vàng đậu trên bông hoa. Em định đưa tay bắt, nhưng ông khẽ nhắc:\r\n- Con hãy ngắm bằng mắt thôi. Đôi cánh bướm mỏng manh, nếu chạm mạnh có thể làm bướm bị thương.\r\n\r\nMai rụt tay lại. Khi khu vườn gọn gàng, ông nói:\r\n- Chăm cây không chỉ là tưới nước; còn phải biết quan sát và hiểu điều cây cần.\r\n\r\nMai mỉm cười, cảm thấy mình vừa học được một bài học mới.\r\n\r\nCâu hỏi: Trong câu “Đôi cánh bướm mỏng manh, nếu chạm mạnh có thể làm bướm bị thương”, từ “mỏng manh” có nghĩa gần nhất với cách giải thích nào?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Có vẻ ngoài nhỏ bé, đẹp mắt và nhiều màu sắc."
+          },
+          {
+            "id": "B",
+            "text": "Yếu ớt, dễ bị tổn thương hoặc hư hỏng."
+          },
+          {
+            "id": "C",
+            "text": "Có khả năng bay nhanh và di chuyển linh hoạt."
+          },
+          {
+            "id": "D",
+            "text": "Nhẹ nhàng, mềm mại và luôn chuyển động."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Trong ngữ cảnh này, “mỏng manh” chỉ sự yếu ớt, dễ bị tổn thương.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 25,
+      "QuestionID": "V2.25",
+      "Type": "mc",
+      "QuestionText": "Đọc câu chuyện sau và trả lời câu hỏi:\r\n\r\nKHU VƯỜN SAU CƠN MƯA\r\nChiều thứ bảy, Mai theo ông ra khu vườn sau nhà. Cơn mưa đêm trước làm đất mềm và để lại những giọt nước long lanh trên lá. Một vài cành hoa cúc nghiêng xuống; đất quanh gốc cũng bị nước mưa cuốn đi.\r\n\r\nÔng không vội dựng cành hoa ngay mà bảo Mai quan sát xem cây nào cần được chăm sóc trước. Mai nhận ra khóm cúc bị trơ rễ, liền cùng ông vun thêm đất, cắm một que nhỏ để đỡ thân cây rồi tưới nhẹ.\r\n\r\nĐang làm, Mai thấy một chú bướm vàng đậu trên bông hoa. Em định đưa tay bắt, nhưng ông khẽ nhắc:\r\n- Con hãy ngắm bằng mắt thôi. Đôi cánh bướm mỏng manh, nếu chạm mạnh có thể làm bướm bị thương.\r\n\r\nMai rụt tay lại. Khi khu vườn gọn gàng, ông nói:\r\n- Chăm cây không chỉ là tưới nước; còn phải biết quan sát và hiểu điều cây cần.\r\n\r\nMai mỉm cười, cảm thấy mình vừa học được một bài học mới.\r\n\r\nCâu hỏi: Vì sao sau lời nhắc nhở của ông, Mai đã rụt tay lại?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Vì Mai sợ chú bướm sẽ bay đến tấn công mình."
+          },
+          {
+            "id": "B",
+            "text": "Vì Mai hiểu rằng việc chạm vào cánh bướm có thể làm bướm bị tổn thương."
+          },
+          {
+            "id": "C",
+            "text": "Vì Mai không còn muốn nhìn ngắm những bông hoa trong vườn."
+          },
+          {
+            "id": "D",
+            "text": "Vì Mai muốn quay lại tiếp tục tưới nước cho khóm hoa cúc."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Mai hiểu lời ông giải thích rằng cánh bướm mỏng manh và có thể bị thương nếu chạm mạnh.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 26,
+      "QuestionID": "V2.26",
+      "Type": "mc",
+      "QuestionText": "Đọc câu chuyện sau và trả lời câu hỏi:\r\n\r\nKHU VƯỜN SAU CƠN MƯA\r\nChiều thứ bảy, Mai theo ông ra khu vườn sau nhà. Cơn mưa đêm trước làm đất mềm và để lại những giọt nước long lanh trên lá. Một vài cành hoa cúc nghiêng xuống; đất quanh gốc cũng bị nước mưa cuốn đi.\r\n\r\nÔng không vội dựng cành hoa ngay mà bảo Mai quan sát xem cây nào cần được chăm sóc trước. Mai nhận ra khóm cúc bị trơ rễ, liền cùng ông vun thêm đất, cắm một que nhỏ để đỡ thân cây rồi tưới nhẹ.\r\n\r\nĐang làm, Mai thấy một chú bướm vàng đậu trên bông hoa. Em định đưa tay bắt, nhưng ông khẽ nhắc:\r\n- Con hãy ngắm bằng mắt thôi. Đôi cánh bướm mỏng manh, nếu chạm mạnh có thể làm bướm bị thương.\r\n\r\nMai rụt tay lại. Khi khu vườn gọn gàng, ông nói:\r\n- Chăm cây không chỉ là tưới nước; còn phải biết quan sát và hiểu điều cây cần.\r\n\r\nMai mỉm cười, cảm thấy mình vừa học được một bài học mới.\r\n\r\nCâu hỏi: Thông điệp nào dưới đây phù hợp nhất với nội dung câu chuyện?",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "options": [
+          {
+            "id": "A",
+            "text": "Muốn khu vườn đẹp, chúng ta chỉ cần thường xuyên tưới thật nhiều nước."
+          },
+          {
+            "id": "B",
+            "text": "Khi chăm sóc cây cối, cần biết quan sát, yêu thương và hiểu những gì thiên nhiên cần."
+          },
+          {
+            "id": "C",
+            "text": "Chỉ người lớn mới có thể biết cách chăm sóc và bảo vệ cây trồng."
+          },
+          {
+            "id": "D",
+            "text": "Những loài bướm trong vườn thường gây nguy hiểm cho các loài hoa."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu chuyện nhấn mạnh việc quan sát, thấu hiểu và yêu thương thiên nhiên.",
+      "Answer": {
+        "correct": "B"
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 27,
+      "QuestionID": "V2.27",
+      "Type": "order",
+      "QuestionText": "Bốn sự việc dưới đây được trích từ câu chuyện ở phần đọc hiểu nhưng đã bị đảo lộn thứ tự. Hãy sắp xếp chúng theo đúng trình tự diễn biến của câu chuyện.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "Mai rụt tay lại sau khi nghe lời nhắc nhở của ông."
+          },
+          {
+            "id": "i2",
+            "text": "Ông nhắc Mai chỉ nên ngắm chú bướm bằng mắt để tránh làm tổn thương đôi cánh của nó."
+          },
+          {
+            "id": "i3",
+            "text": "Hai ông cháu cùng vun đất, cắm que đỡ cành hoa và tưới nhẹ cho khóm cúc."
+          },
+          {
+            "id": "i4",
+            "text": "Mai nhìn thấy chú bướm vàng và định đưa tay bắt."
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Trình tự: chăm sóc khóm cúc; Mai nhìn thấy bướm và định bắt; ông nhắc nhở; Mai rụt tay lại.",
+      "Answer": {
+        "correctOrder": [
+          "i3",
+          "i4",
+          "i2",
+          "i1"
+        ]
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 28,
+      "QuestionID": "V2.28",
+      "Type": "drag_drop",
+      "QuestionText": "Chọn các từ trong ngân hàng từ và kéo vào chỗ trống để hoàn thành đoạn văn. Mỗi từ chỉ được sử dụng một lần.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Trong giờ sinh hoạt, cô giáo tuyên dương Nam vì bạn luôn {{b1}} làm bài, {{b2}} giúp đỡ bạn bè và biết {{b3}} khi mắc lỗi.",
+        "blanks": [
+          {
+            "id": "b1"
+          },
+          {
+            "id": "b2"
+          },
+          {
+            "id": "b3"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "chăm chỉ"
+          },
+          {
+            "id": "w2",
+            "text": "sẵn lòng"
+          },
+          {
+            "id": "w3",
+            "text": "xin lỗi"
+          },
+          {
+            "id": "w4",
+            "text": "khoe khoang"
+          },
+          {
+            "id": "w5",
+            "text": "lơ đãng"
+          }
+        ],
+        "allowReuse": false
+      },
+      "Points": 1,
+      "Explanation": "Các từ phù hợp lần lượt là: chăm chỉ, sẵn lòng, xin lỗi.",
+      "Answer": {
+        "placements": {
+          "b1": "w1",
+          "b2": "w2",
+          "b3": "w3"
+        }
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 29,
+      "QuestionID": "V2.29",
+      "Type": "select_fill",
+      "QuestionText": "Chọn từ thích hợp nhất cho mỗi vị trí để hoàn thành câu văn có quan hệ nguyên nhân - kết quả.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "{{b1}} trời mưa khá to, các bạn mặc áo mưa cẩn thận, {{b2}} cả lớp vẫn đến trường đúng giờ.",
+        "blanks": [
+          {
+            "id": "b1",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Vì"
+              },
+              {
+                "id": "o2",
+                "text": "Tuy"
+              },
+              {
+                "id": "o3",
+                "text": "Nếu"
+              }
+            ]
+          },
+          {
+            "id": "b2",
+            "options": [
+              {
+                "id": "o4",
+                "text": "Nhưng"
+              },
+              {
+                "id": "o5",
+                "text": "Nên"
+              },
+              {
+                "id": "o6",
+                "text": "Vì"
+              }
+            ]
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Cặp từ “Vì ... nên ...” thể hiện quan hệ nguyên nhân - kết quả.",
+      "Answer": {
+        "blanks": {
+          "b1": "o1",
+          "b2": "o5"
+        }
+      }
+    },
+    {
+      "Test": "V2",
+      "TestName": "Thi Hương - Đề số 2",
+      "Ques": 30,
+      "QuestionID": "V2.30",
+      "Type": "fill",
+      "QuestionText": "Viết các cụm từ thích hợp để hoàn thành ba câu về một người em yêu quý: câu giới thiệu, câu nêu hoạt động và câu nêu đặc điểm. Có thể thay các cụm từ mẫu bằng câu trả lời phù hợp của em.",
+      "Image": "",
+      "AudioVideo": "",
+      "MediaType": "",
+      "QuestionData": {
+        "template": "Đây là {{b1}}. Mỗi ngày, người đó {{b2}}. Người đó rất {{b3}}.",
+        "blanks": [
+          {
+            "id": "b1",
+            "placeholder": "Giới thiệu người đó",
+            "width": 240
+          },
+          {
+            "id": "b2",
+            "placeholder": "Nêu hoạt động",
+            "width": 260
+          },
+          {
+            "id": "b3",
+            "placeholder": "Nêu đặc điểm",
+            "width": 220
+          }
+        ]
+      },
+      "Points": 1,
+      "Explanation": "Câu hỏi vận dụng mở. Các đáp án trong Answer chỉ là ví dụ; nên kiểm tra thủ công để chấp nhận câu đúng khác.",
+      "Answer": {
+        "blanks": {
+          "b1": [
+            "người bạn thân của em",
+            "người mẹ kính yêu của em",
+            "người ông mà em yêu quý"
+          ],
+          "b2": [
+            "đọc sách cùng em",
+            "giúp đỡ mọi người",
+            "chăm sóc khu vườn"
+          ],
+          "b3": [
+            "chăm chỉ",
+            "tốt bụng",
+            "hiền hậu"
+          ]
+        }
+      }
+    }
+  ]
+}
