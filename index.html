@@ -588,7 +588,7 @@
 
   </style>
 </head>
-<body data-initial-page="<?= initialPage ?>">
+<body data-initial-page="student">
   <main id="homeScreen" class="app-shell">
     <div class="home-wrap">
       <header class="hero-banner">
@@ -874,7 +874,13 @@
 
     const adminState = { authorized:false, email:'', tests:[], questions:[], editingId:null, importRows:[], importValidation:null, bankPage:1 };
     const CLOUDINARY_CONFIG = { cloudName:'YOUR_CLOUDINARY_CLOUD_NAME', unsignedUploadPreset:'YOUR_UNSIGNED_UPLOAD_PRESET' };
-    const STUDENT_WEB_APP_URL = 'PASTE_STUDENT_WEB_APP_URL_HERE';
+    // Bản Vercel dành cho học sinh: dữ liệu được đọc từ data.json đặt cạnh index.html.
+    // Khi cập nhật ngân hàng câu hỏi, chỉ cần thay data.json rồi deploy lại Vercel.
+    const DATA_JSON_URL = new URL('./data.json', window.location.href).toString();
+    let APP_DATA = null;
+
+    // Các hằng số dưới đây chỉ còn được dùng bởi phần Admin cũ (không triển khai trên Vercel).
+    const STUDENT_WEB_APP_URL = './';
     const ADMIN_HEADERS = ['Test','TestName','Ques','QuestionID','Type','QuestionText','Image','AudioVideo','MediaType','QuestionData','Points','Explanation','Answer'];
 
     const $ = (selector, root = document) => root.querySelector(selector);
@@ -960,6 +966,53 @@
       try { return JSON.parse(value); } catch (_) { return fallback; }
     }
     function asArray(value) { return Array.isArray(value) ? value : []; }
+
+    async function loadAppData(forceReload = false) {
+      if (APP_DATA && !forceReload) return APP_DATA;
+      const response = await fetch(DATA_JSON_URL, {
+        method: 'GET',
+        cache: 'no-store',
+        headers: { 'Accept': 'application/json' }
+      });
+      if (!response.ok) {
+        throw new Error('Không tải được data.json (HTTP ' + response.status + '). Hãy đặt data.json cùng thư mục với index.html trên GitHub rồi deploy lại Vercel.');
+      }
+      let data;
+      try { data = await response.json(); }
+      catch (_) { throw new Error('data.json không đúng định dạng JSON. Hãy xuất lại từ Google Apps Script và kiểm tra file trước khi upload.'); }
+      if (!data || !Array.isArray(data.rounds) || !Array.isArray(data.questions)) {
+        throw new Error('Cấu trúc data.json không hợp lệ. Cần có hai danh sách "rounds" và "questions".');
+      }
+      APP_DATA = data;
+      return APP_DATA;
+    }
+
+    function normalizeQuestionRecord(record, index) {
+      const q = record || {};
+      return {
+        ...q,
+        questionId: String(q.questionId != null ? q.questionId : (q.QuestionID != null ? q.QuestionID : (q.id != null ? q.id : index + 1))),
+        ques: Number(q.ques != null ? q.ques : (q.Ques != null ? q.Ques : index + 1)),
+        type: String(q.type || q.Type || '').toLowerCase(),
+        questionText: q.questionText != null ? q.questionText : (q.QuestionText || ''),
+        image: q.image != null ? q.image : (q.Image || ''),
+        audioVideo: q.audioVideo != null ? q.audioVideo : (q.AudioVideo || ''),
+        mediaType: String(q.mediaType || q.MediaType || '').toLowerCase(),
+        questionData: parseJSON(q.questionData != null ? q.questionData : q.QuestionData, {}),
+        answer: parseJSON(q.answer != null ? q.answer : q.Answer, {}),
+        points: Number(q.points != null ? q.points : (q.Points != null ? q.Points : 10)),
+        explanation: q.explanation != null ? q.explanation : (q.Explanation || '')
+      };
+    }
+
+    function getQuestionsForTest(testId) {
+      if (!APP_DATA) throw new Error('Dữ liệu bài thi chưa được tải. Vui lòng tải lại trang.');
+      return APP_DATA.questions
+        .filter(record => String(record.Test != null ? record.Test : (record.testId != null ? record.testId : record.test)) === String(testId))
+        .map(normalizeQuestionRecord)
+        .sort((a, b) => Number(a.ques) - Number(b.ques));
+    }
+
     // Chuẩn hóa dữ liệu danh sách trong các dạng câu hỏi ghép cặp, sắp xếp, phân loại và kéo thả.
     // Hỗ trợ dữ liệu mới dạng [{id, text}], mảng giá trị đơn và dữ liệu cũ dạng object.
     function normalizeItems(value) {
@@ -1072,12 +1125,20 @@
     async function loadTests() {
       $('#testsContainer').innerHTML = '<div class="loading-state"><div class="loading-spinner"></div>Đang tải danh sách vòng thi...</div>';
       try {
-        const response = await gasCall('getTests');
-        state.tests = normalizeTests(response);
+        const data = await loadAppData();
+        const counts = {};
+        data.questions.forEach(question => {
+          const id = String(question.Test != null ? question.Test : (question.testId != null ? question.testId : question.test));
+          if (id && id !== 'undefined') counts[id] = (counts[id] || 0) + 1;
+        });
+        state.tests = normalizeTests(data.rounds).map(test => ({
+          ...test,
+          totalQuestions: counts[String(test.testId)] || 0
+        }));
         renderTests();
       } catch (error) {
         $('#testsContainer').innerHTML = `<div class="error-state">${esc(error.message)}<br><button class="secondary-btn small-btn" id="reloadTestsBtn" type="button">Thử tải lại</button></div>`;
-        const retry = $('#reloadTestsBtn'); if (retry) retry.addEventListener('click', loadTests);
+        const retry = $('#reloadTestsBtn'); if (retry) retry.addEventListener('click', () => loadTests());
       }
     }
 
@@ -1170,14 +1231,14 @@
       state.attemptStorageKey = getAttemptStorageKey(testId);
       showScreen('exam');
       try {
-        const response = await gasCall('getTestQuestions', testId);
-        state.questions = asArray(response && response.questions).map((q, index) => ({
-          ...q,
-          questionId: getQuestionId(q, index),
-          ques: q.ques != null ? q.ques : index + 1,
-          type: String(q.type || q.Type || '').toLowerCase(),
-          questionData: parseJSON(q.questionData, {})
-        }));
+        const questions = getQuestionsForTest(testId);
+        const response = {
+          testId: String(testId),
+          testName: test.testName,
+          duration: test.duration,
+          questions
+        };
+        state.questions = asArray(response.questions);
         if (!state.questions.length) {
           state.examActive = false;
           $('#questionList').innerHTML = '<div class="empty-state">Bài thi này hiện chưa có câu hỏi.</div>';
@@ -1734,6 +1795,159 @@
       if (clock) clock.classList.toggle('timer-warning', Boolean(state.deadlineAt && value <= 60));
     }
 
+    function normalizeAnswerText(value) {
+      return String(value == null ? '' : value).trim().replace(/\\s+/g, ' ').toLocaleLowerCase('vi');
+    }
+    function answerMatches(userValue, expectedValue) {
+      if (Array.isArray(expectedValue)) return expectedValue.some(value => answerMatches(userValue, value));
+      return normalizeAnswerText(userValue) === normalizeAnswerText(expectedValue);
+    }
+    function objectMap(value) {
+      return value && typeof value === 'object' && !Array.isArray(value) ? value : {};
+    }
+    function getCorrectAnswer(q) {
+      return objectMap(q.answer || parseJSON(q.Answer, {}));
+    }
+    function gradeQuestion(q, userAnswer) {
+      const data = q.questionData || {};
+      const correct = getCorrectAnswer(q);
+      const actual = objectMap(userAnswer);
+      switch (q.type) {
+        case 'mc': {
+          const expected = correct.correct != null ? correct.correct : correct.answer;
+          return Array.isArray(expected)
+            ? expected.some(value => String(value) === String(userAnswer))
+            : String(expected == null ? '' : expected) === String(userAnswer == null ? '' : userAnswer);
+        }
+        case 'fill': {
+          const expected = objectMap(correct.blanks || correct);
+          const given = objectMap(userAnswer && userAnswer.blanks ? userAnswer.blanks : userAnswer);
+          const blanks = getBlankList(data);
+          return blanks.length > 0 && blanks.every(blank =>
+            given[blank.id] != null && answerMatches(given[blank.id], expected[blank.id])
+          );
+        }
+        case 'match': {
+          const expected = objectMap(correct.pairs);
+          const left = normalizeItems(data.left);
+          return left.length > 0 && left.every(item =>
+            actual[item.id] != null && String(actual[item.id]) === String(expected[item.id] == null ? '' : expected[item.id])
+          );
+        }
+        case 'order': {
+          const expected = asArray(correct.correctOrder || correct.order).map(String);
+          const given = asArray(userAnswer).map(String);
+          return expected.length > 0 && expected.length === given.length && expected.every((id, index) => id === given[index]);
+        }
+        case 'categorization': {
+          const expected = objectMap(correct.assignments);
+          const items = normalizeItems(data.items);
+          return items.length > 0 && items.every(item =>
+            actual[item.id] != null && String(actual[item.id]) === String(expected[item.id] == null ? '' : expected[item.id])
+          );
+        }
+        case 'drag_drop': {
+          const expected = objectMap(correct.placements);
+          const blanks = getBlankList(data);
+          return blanks.length > 0 && blanks.every(blank =>
+            actual[blank.id] != null && String(actual[blank.id]) === String(expected[blank.id] == null ? '' : expected[blank.id])
+          );
+        }
+        case 'select_fill': {
+          const expected = objectMap(correct.blanks);
+          const given = objectMap(userAnswer && userAnswer.blanks ? userAnswer.blanks : userAnswer);
+          const blanks = getBlankList(data);
+          return blanks.length > 0 && blanks.every(blank =>
+            given[blank.id] != null && String(given[blank.id]) === String(expected[blank.id] == null ? '' : expected[blank.id])
+          );
+        }
+        default:
+          return false;
+      }
+    }
+    function displayQuestionAnswer(q, value, isCorrectAnswer = false) {
+      if (value == null) return 'Chưa trả lời';
+      const data = q.questionData || {};
+      const correct = getCorrectAnswer(q);
+      if (isCorrectAnswer) {
+        if (q.type === 'mc') value = correct.correct != null ? correct.correct : correct.answer;
+        else if (q.type === 'fill' || q.type === 'select_fill') value = correct.blanks || correct;
+        else if (q.type === 'match') value = correct.pairs || {};
+        else if (q.type === 'order') value = correct.correctOrder || correct.order || [];
+        else if (q.type === 'categorization') value = correct.assignments || {};
+        else if (q.type === 'drag_drop') value = correct.placements || {};
+      }
+      const map = objectMap(value);
+      const labelFor = (items, id) => {
+        const item = normalizeItems(items).find(entry => entry.id === String(id));
+        return item ? item.text : String(id);
+      };
+      if (q.type === 'mc') {
+        const ids = Array.isArray(value) ? value : [value];
+        return ids.map(id => {
+          const option = asArray(data.options).find((entry, index) => String(entry.id != null ? entry.id : index) === String(id));
+          return option ? String(option.text != null ? option.text : (option.label || id)) : String(id);
+        }).join(' / ');
+      }
+      if (q.type === 'fill') {
+        const source = isCorrectAnswer ? objectMap(correct.blanks || correct) : objectMap(value && value.blanks ? value.blanks : value);
+        return Object.entries(source).map(([id, answer]) => `${id}: ${Array.isArray(answer) ? answer.join(' / ') : answer}`).join('; ') || 'Chưa trả lời';
+      }
+      if (q.type === 'match') {
+        return Object.entries(map).map(([leftId, rightId]) => `${labelFor(data.left, leftId)} → ${labelFor(data.right, rightId)}`).join('; ') || 'Chưa trả lời';
+      }
+      if (q.type === 'order') {
+        return asArray(value).map(id => labelFor(data.items, id)).join(' → ') || 'Chưa trả lời';
+      }
+      if (q.type === 'categorization') {
+        return Object.entries(map).map(([itemId, categoryId]) => `${labelFor(data.items, itemId)} → ${labelFor(data.categories, categoryId)}`).join('; ') || 'Chưa trả lời';
+      }
+      if (q.type === 'drag_drop') {
+        return Object.entries(map).map(([blankId, wordId]) => `${blankId}: ${labelFor(data.wordBank, wordId)}`).join('; ') || 'Chưa trả lời';
+      }
+      if (q.type === 'select_fill') {
+        const source = isCorrectAnswer ? objectMap(correct.blanks) : objectMap(value && value.blanks ? value.blanks : value);
+        return Object.entries(source).map(([blankId, optionId]) => {
+          const blank = getBlankList(data).find(entry => entry.id === String(blankId));
+          const option = blank && asArray(blank.options).find((entry, index) => String(entry.id != null ? entry.id : (entry.value != null ? entry.value : index)) === String(optionId));
+          return `${blankId}: ${option ? (option.text != null ? option.text : (option.label || option.value)) : optionId}`;
+        }).join('; ') || 'Chưa trả lời';
+      }
+      return formatAnswer(value);
+    }
+    function gradeSubmissionLocally() {
+      const total = state.questions.length;
+      let correctCount = 0, unansweredCount = 0, earnedPoints = 0, maxScore = 0;
+      const review = state.questions.map(q => {
+        const userAnswer = state.answers[q.questionId];
+        const answered = isAnswered(q);
+        const isCorrect = answered && gradeQuestion(q, userAnswer);
+        const points = Number.isFinite(Number(q.points)) ? Number(q.points) : 10;
+        maxScore += points;
+        if (!answered) unansweredCount++;
+        if (isCorrect) { correctCount++; earnedPoints += points; }
+        return {
+          ques: q.ques,
+          questionText: q.questionText,
+          isCorrect,
+          userAnswer: displayQuestionAnswer(q, userAnswer, false),
+          correctAnswer: displayQuestionAnswer(q, getCorrectAnswer(q), true),
+          explanation: q.explanation || ''
+        };
+      });
+      const wrongCount = Math.max(0, total - correctCount - unansweredCount);
+      return {
+        totalQuestions: total,
+        correctCount,
+        wrongCount,
+        unansweredCount,
+        percentage: total ? correctCount / total * 100 : 0,
+        score: Math.round(earnedPoints * 100) / 100,
+        maxScore: Math.round(maxScore * 100) / 100,
+        review
+      };
+    }
+
     async function submitExam(autoSubmit = false) {
       if (state.submitting || state.confirmingSubmit || !state.currentTest) return;
       const unanswered = state.questions.filter(q => !isAnswered(q)).length;
@@ -1750,8 +1964,9 @@
       state.submitting = true; stopTimer(); saveAttemptProgress(true);
       $('#submitTopBtn').disabled = true; $('#submitTopBtn').textContent = 'Đang nộp...';
       try {
-        const payload = { testId: state.currentTest.testId, answers: state.answers, durationSeconds: state.elapsedSeconds };
-        const result = await gasCall('submitTest', payload);
+        // Chấm điểm ngay trên trình duyệt từ Answer có trong data.json.
+        // Lưu ý: đây là chế độ luyện tập tĩnh, không gửi kết quả lên máy chủ.
+        const result = gradeSubmissionLocally();
         state.lastResult = result || {};
         clearSavedAttempt(state.currentTest.testId);
         state.examActive = false;
@@ -1779,7 +1994,7 @@
       const score = Number(result.score != null ? result.score : (result.earnedPoints || 0));
       const maxScore = Number(result.maxScore != null ? result.maxScore : (result.totalPoints != null ? result.totalPoints : total * 10));
       $('#resultScore').innerHTML = `${score} <small>/ ${maxScore}</small>`;
-      $('#resultScoreCaption').textContent = `Mỗi câu đúng được 10 điểm · ${correct}/${total} câu đúng`;
+      $('#resultScoreCaption').textContent = `Điểm tối đa theo đề: ${maxScore} · ${correct}/${total} câu đúng`;
       $('#resultSummary').textContent = `Em đã hoàn thành ${total} câu hỏi. Thời gian làm bài: ${formatTime(state.elapsedSeconds)}.`;
       const review = asArray(result.review || result.details || result.answersReview);
       if (review.length) {
@@ -1849,8 +2064,11 @@
     }
     async function initializeApp() {
       const page = new URLSearchParams(window.location.search).get('page') || document.body.dataset.initialPage;
-      if (page === 'admin') { showAdminScreen(); return; }
-      showScreen('home'); loadTests();
+      if (page === 'admin') {
+        showToast('Bản Vercel hiện chỉ dành cho học sinh. Trang quản trị vẫn được quản lý riêng trên Google Apps Script.', 4500);
+      }
+      showScreen('home');
+      await loadTests();
     }
     function showAdminScreen() {
       showScreen('home');
@@ -2376,7 +2594,7 @@
       }
     }, true);
 
-    // Khởi động: trang thi mặc định; ?page=admin mở khu vực quản trị.
+    // Khởi động bản Vercel: chỉ tải giao diện học sinh và dữ liệu từ data.json.
     initializeApp();
   </script>
 </body>
