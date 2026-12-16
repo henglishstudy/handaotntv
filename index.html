@@ -915,7 +915,165 @@
     const $ = (selector, root = document) => root.querySelector(selector);
     const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 
+    // Static student transport. Existing Google Apps Script transport remains available for Admin.
+    const STATIC_DATA_URL = './data.json';
+    let staticCatalogPromise = null;
+    const staticOwn = (obj,key) => Object.prototype.hasOwnProperty.call(obj || {},key);
+    function staticPick(obj,...keys) {
+      for (const key of keys) if (staticOwn(obj,key) && obj[key] != null && obj[key] !== '') return obj[key];
+      return undefined;
+    }
+    function staticParse(value,label) {
+      if (typeof value !== 'string') return value;
+      try { return JSON.parse(value); } catch (_) { throw new Error(label+' không phải JSON hợp lệ.'); }
+    }
+    function staticCatalog(raw) {
+      if (raw?.success === false) throw new Error(raw.message || 'data.json báo lỗi.');
+      if (raw && !Array.isArray(raw) && raw.data && !raw.tests && !raw.questions && !raw.rows) raw=raw.data;
+      const groups=new Map();
+      const getGroup=(row,fallback) => {
+        const id=String(staticPick(row,'testId','Test','test','id') ?? fallback ?? '').trim();
+        if (!id) throw new Error('data.json thiếu mã vòng thi (Test).');
+        if (!groups.has(id)) groups.set(id,{testId:id,testName:id,totalQuestions:0,questions:[]});
+        const g=groups.get(id);
+        for (const [key,alias] of Object.entries({testName:'TestName',roundNo:'RoundNo',openDate:'OpenDate',closeDate:'CloseDate',duration:'Duration',description:'Description',questionTarget:'QuestionTarget',isActive:'IsActive'})) {
+          const v=staticPick(row,key,alias,...(key==='testName'?['name']:[])); if(v!==undefined) g[key]=v;
+        }
+        if (g.isActive!==undefined) g.isActive=!['false','0','no','inactive','off'].includes(String(g.isActive).toLowerCase());
+        return g;
+      };
+      const addQuestion=(row,g) => {
+        if (!row || typeof row!=='object') throw new Error('Dòng câu hỏi không hợp lệ.');
+        const id=String(staticPick(row,'questionId','QuestionID','id') ?? '').trim();
+        const type=String(staticPick(row,'type','Type') ?? '').toLowerCase().trim();
+        if(!id && !type) return; // metadata-only round row
+        if(!id) throw new Error('Thiếu QuestionID trong vòng '+g.testId);
+        if(!['mc','fill','match','order','categorization','drag_drop','select_fill'].includes(type)) throw new Error('Type không hợp lệ: '+id);
+        if(g.questions.some(q=>q.questionId===id)) throw new Error('QuestionID trùng: '+id);
+        const qd=staticParse(staticPick(row,'questionData','QuestionData') ?? {},'QuestionData '+id);
+        let answer=staticPick(row,'answer','Answer','correctAnswer');
+        if(typeof answer==='string') {try{answer=JSON.parse(answer);}catch(_){if(type!=='mc')throw new Error('Answer không hợp lệ: '+id);}}
+        if(answer==null || answer==='') throw new Error('Thiếu Answer của câu '+id+'; cần xuất kèm đáp án để chấm bài tĩnh.');
+        if(type==='mc' && (typeof answer!=='object'||Array.isArray(answer))) answer={correct:answer};
+        if(type==='order' && Array.isArray(answer)) answer={correctOrder:answer};
+        if(!qd || typeof qd!=='object' || Array.isArray(qd) || !answer || typeof answer!=='object' || Array.isArray(answer)) throw new Error('QuestionData/Answer không hợp lệ: '+id);
+        g.questions.push({questionId:id,ques:staticPick(row,'ques','Ques','questionNo') ?? g.questions.length+1,type,questionText:staticPick(row,'questionText','QuestionText') ?? '',image:staticPick(row,'image','Image') ?? '',audioVideo:staticPick(row,'audioVideo','AudioVideo') ?? '',mediaType:staticPick(row,'mediaType','MediaType') ?? '',questionData:qd,points:10,answer,explanation:staticPick(row,'explanation','Explanation') ?? ''});
+      };
+      const consume=(rows,fallback) => {
+        if(!Array.isArray(rows)) throw new Error('data.json cần danh sách câu hỏi hoặc danh sách vòng thi.');
+        for(const row of rows){
+          if(!row || typeof row!=='object') throw new Error('Dòng dữ liệu không hợp lệ.');
+          const g=getGroup(row,fallback);
+          if(Array.isArray(row.questions)) row.questions.forEach(q=>addQuestion(q,g));
+          else addQuestion(row,g);
+        }
+      };
+      if(Array.isArray(raw)) consume(raw);
+      else if(raw && typeof raw==='object') {
+        if(Array.isArray(raw.tests)) {
+          for(const t of raw.tests){const g=getGroup(t); if(Array.isArray(t.questions)) t.questions.forEach(q=>addQuestion(q,g));}
+          if(Array.isArray(raw.questions)) consume(raw.questions);
+          else if(raw.questions && typeof raw.questions==='object') for(const [id,qs] of Object.entries(raw.questions)){const g=getGroup({},id);(Array.isArray(qs)?qs:qs.questions||[]).forEach(q=>addQuestion(q,g));}
+        } else if(Array.isArray(raw.rows)) consume(raw.rows);
+        else if(Array.isArray(raw.questions)) {
+          if(staticPick(raw,'testId','Test','test')) {const g=getGroup(raw); raw.questions.forEach(q=>addQuestion(q,g));} else consume(raw.questions);
+        } else throw new Error('Không nhận diện được cấu trúc data.json.');
+      } else throw new Error('data.json không hợp lệ.');
+      for(const g of groups.values()){g.questions.sort((a,b)=>Number(a.ques)-Number(b.ques));g.totalQuestions=g.questions.length;}
+      return [...groups.values()].sort((a,b)=> (Number(a.roundNo)||0)-(Number(b.roundNo)||0) || a.testId.localeCompare(b.testId,'vi',{numeric:true}));
+    }
+    function loadStaticCatalog(refresh=false) {
+      if(refresh) staticCatalogPromise=null;
+      if(!staticCatalogPromise) staticCatalogPromise=(async()=>{
+        const response=await fetch(STATIC_DATA_URL,{cache:'no-store'});
+        if(!response.ok) throw new Error('Không tải được data.json (HTTP '+response.status+'). Hãy đặt file cùng thư mục index.html.');
+        return staticCatalog(await response.json());
+      })().catch(error=>{staticCatalogPromise=null;throw error;});
+      return staticCatalogPromise;
+    }
+    async function staticStudentCall(name,arg) {
+      const groups=await loadStaticCatalog(name==='getTests');
+      if(name==='getTests') return groups.map(({questions,...meta})=>meta);
+      const id=String(name==='submitTest'?arg?.testId:arg);
+      const g=groups.find(t=>t.testId===id);
+      if(!g || !g.questions.length) throw new Error('Không tìm thấy câu hỏi của vòng '+id);
+      if(name==='getTestQuestions') return {...g,questions:g.questions.map(({answer,explanation,...q})=>q)};
+      if(name==='submitTest') {
+        const answers=arg.answers || {}; let correctCount=0,incorrectCount=0,unansweredCount=0;
+        const review=g.questions.map(q=>{
+          const actual=staticOwn(answers,q.questionId)?answers[q.questionId]:null;
+          const empty=isEmptyAnswer_(actual), correct=!empty && gradeQuestion_(q.type,actual,q.answer);
+          if(empty) unansweredCount++; else if(correct) correctCount++; else incorrectCount++;
+          return {questionId:q.questionId,ques:q.ques,questionText:q.questionText,userAnswer:actual??'',correctAnswer:q.answer,explanation:q.explanation,isCorrect:correct,isUnanswered:empty,points:10,pointsEarned:correct?10:0};
+        });
+        const score=correctCount*10,maxScore=g.questions.length*10;
+        return {success:true,testId:id,testName:g.testName,totalQuestions:g.questions.length,correctCount,incorrectCount,unansweredCount,score,maxScore,earnedPoints:score,totalPoints:maxScore,percentage:score/maxScore*100,review,analyticsSaved:false};
+      }
+      throw new Error('API không hỗ trợ ở chế độ JSON tĩnh.');
+    }
+
+function normalizeText_(value) {
+  return String(value == null ? '' : value).normalize('NFC').trim().replace(/\s+/g, ' ').toLocaleLowerCase('vi-VN');
+}
+function normalizeId_(value) { return String(value == null ? '' : value).trim(); }
+function isEmptyAnswer_(value) {
+  if (value === null || value === undefined || value === '') return true;
+  if (Array.isArray(value)) return value.length === 0;
+  if (typeof value === 'object') {
+    const values = Object.values(value);
+    return values.length === 0 || values.every(item => item === null || item === undefined || (typeof item === 'string' && item.trim() === '') || (Array.isArray(item) && item.length === 0));
+  }
+  return false;
+}
+function mapsEqual_(student, expected) {
+  if (!student || !expected || typeof student !== 'object' || typeof expected !== 'object' || Array.isArray(student) || Array.isArray(expected)) return false;
+  const a = Object.keys(student).sort(), b = Object.keys(expected).sort();
+  return JSON.stringify(a) === JSON.stringify(b) && b.every(key => normalizeId_(student[key]) === normalizeId_(expected[key]));
+}
+function gradeMC_(student, expected) {
+  const correct = expected.correct !== undefined ? expected.correct : expected.answer;
+  const selected = student && typeof student === 'object' ? (student.selected ?? student.answer ?? student.value) : student;
+  if (selected == null) return false;
+  const a = (Array.isArray(selected) ? selected : [selected]).map(normalizeId_).sort();
+  const b = (Array.isArray(correct) ? correct : [correct]).map(normalizeId_).sort();
+  return JSON.stringify(a) === JSON.stringify(b);
+}
+function gradeTextMap_(student, expected) {
+  const s = student && student.blanks ? student.blanks : student;
+  const e = expected && expected.blanks ? expected.blanks : expected;
+  if (!s || !e || typeof s !== 'object' || typeof e !== 'object') return false;
+  const keys = Object.keys(e);
+  return keys.length > 0 && keys.every(key => {
+    const accepted = Array.isArray(e[key]) ? e[key] : [e[key]];
+    return accepted.some(value => normalizeText_(value) === normalizeText_(s[key]));
+  }) && Object.keys(s).length === keys.length;
+}
+function gradeOrder_(student, expected) {
+  const s = Array.isArray(student) ? student : (student && (student.order || student.items));
+  const e = expected.correctOrder || expected.order;
+  return Array.isArray(s) && Array.isArray(e) && JSON.stringify(s.map(normalizeId_)) === JSON.stringify(e.map(normalizeId_));
+}
+function gradeQuestion_(type, student, expected) {
+  if (isEmptyAnswer_(student)) return false;
+  switch (type) {
+    case 'mc': return gradeMC_(student, expected);
+    case 'fill': return gradeTextMap_(student, expected);
+    case 'match': return mapsEqual_(student && student.pairs ? student.pairs : student, expected.pairs || expected);
+    case 'order': return gradeOrder_(student, expected);
+    case 'categorization': return mapsEqual_(student && student.assignments ? student.assignments : student, expected.assignments || expected);
+    case 'drag_drop': return mapsEqual_(student && student.placements ? student.placements : student, expected.placements || expected);
+    case 'select_fill': return mapsEqual_(student && student.blanks ? student.blanks : student, expected.blanks || expected);
+    default: throw new Error('Không hỗ trợ dạng câu hỏi: ' + type);
+  }
+}
+
+
     function gasCall(functionName, ...args) {
+      if (!window.google || !window.google.script || !window.google.script.run) {
+        if (['getTests','getTestQuestions','submitTest'].includes(functionName)) return staticStudentCall(functionName,args[0]);
+        if (functionName === 'getAdminStatus') return Promise.resolve({authorized:false,message:'Chế độ JSON tĩnh: hãy mở Admin trên Google Apps Script để quản lý dữ liệu.'});
+        return Promise.reject(new Error('Chức năng Admin cần Google Apps Script; JSON tĩnh không thể ghi Google Sheets hoặc GitHub.'));
+      }
       return new Promise((resolve, reject) => {
         if (!window.google || !google.script || !google.script.run) {
           reject(new Error('Không tìm thấy kết nối Google Apps Script. Hãy mở ứng dụng bằng URL Web App đã triển khai.'));
@@ -2014,7 +2172,7 @@
       if (name === 'editor') $('#qbQuestionTextEditor').focus({preventScroll:true});
     }
     async function initializeApp() {
-      const page = new URLSearchParams(window.location.search).get('page') || document.body.dataset.initialPage;
+      const page = new URLSearchParams(window.location.search).get('page') || (document.body.dataset.initialPage === 'admin' ? 'admin' : 'student');
       if (page === 'admin') { showAdminScreen(); return; }
       showScreen('home'); loadTests();
     }
